@@ -100,7 +100,7 @@
     "redux-immutablejs": "0.0.8",
     "rifraf": "^2.0.3",
     "rimraf": "^2.5.1",
-    "stringstream": "0.0.5",
+    "stringstream": "0.0.6",
     "webpack": "^1.13.3"
   },
   "peerDependencies": {
